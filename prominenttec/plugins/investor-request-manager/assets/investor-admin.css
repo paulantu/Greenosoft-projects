@@ -1,0 +1,585 @@
+/* Investor Admin Styles - assets/investor-admin.css */
+
+/* Dashboard Stats */
+.investor-dashboard {
+    margin: 20px 0;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.stat-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: #6b7280;
+}
+
+.stat-card.total::before {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.stat-card.pending::before {
+    background: #f59e0b;
+}
+
+.stat-card.discussing::before {
+    background: #3b82f6;
+}
+
+.stat-card.accepted::before {
+    background: #10b981;
+}
+
+.stat-card.cancelled::before {
+    background: #ef4444;
+}
+
+.stat-card.follow_up::before {
+    background: #8b5cf6;
+}
+
+.stat-card.completed::before {
+    background: #059669;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #6b7280;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dashboard-actions {
+    margin: 30px 0;
+}
+
+.dashboard-actions .button {
+    margin-right: 10px;
+}
+
+/* Meta Box Styling */
+.investor-meta-box {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 0;
+    margin: -12px -12px 0 -12px;
+}
+
+.meta-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.meta-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.meta-col-1 {
+    flex: 1;
+    min-width: 100%;
+}
+
+.meta-col-2 {
+    flex: 1;
+    min-width: 300px;
+}
+
+.meta-field {
+    margin-bottom: 15px;
+}
+
+.meta-field label {
+    display: block;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.meta-value {
+    background: #f9fafb;
+    padding: 12px 15px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #1f2937;
+}
+
+.meta-value a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.meta-value a:hover {
+    text-decoration: underline;
+}
+
+.subject-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border: none;
+}
+
+.message-content {
+    background: #ffffff;
+    border: 2px solid #e5e7eb;
+    max-height: 120px;
+    overflow-y: auto;
+    line-height: 1.6;
+}
+
+/* Status Management */
+.status-management {
+    background: #f8fafc;
+    border-radius: 8px;
+    margin: 0 -20px;
+    padding: 20px;
+}
+
+.status-select {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 6px;
+    background: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.status-select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.quick-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #374151;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-action:hover {
+    background: #f3f4f6;
+    border-color: #9ca3af;
+    color: #1f2937;
+}
+
+.btn-email:hover {
+    background: #dbeafe;
+    border-color: #3b82f6;
+    color: #1e40af;
+}
+
+.btn-call:hover {
+    background: #dcfce7;
+    border-color: #10b981;
+    color: #047857;
+}
+
+.admin-notes {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 6px;
+    background: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+    font-family: inherit;
+    resize: vertical;
+    min-height: 80px;
+}
+
+.admin-notes:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.update-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-update-status {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    border: none;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(16, 185, 129, 0.2);
+}
+
+.btn-update-status:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+}
+
+.btn-update-status:active {
+    transform: translateY(0);
+}
+
+.btn-update-status:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.update-status-message {
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: none;
+}
+
+.update-status-message.success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.update-status-message.error {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+/* Settings Page */
+.status-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.status-field input[type="text"] {
+    flex: 1;
+    max-width: 300px;
+}
+
+.remove-status {
+    background: #ef4444;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.remove-status:hover {
+    background: #dc2626;
+}
+
+/* Admin List Table Enhancements */
+.wp-list-table .column-title {
+    width: 25%;
+}
+
+.wp-list-table .column-date {
+    width: 15%;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-discussing {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.status-accepted {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-cancelled {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.status-follow_up {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.status-completed {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-stats {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+    
+    .stat-card {
+        padding: 20px 15px;
+    }
+    
+    .stat-number {
+        font-size: 24px;
+    }
+    
+    .meta-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .meta-col-2 {
+        min-width: 100%;
+    }
+    
+    .quick-actions {
+        flex-direction: column;
+    }
+    
+    .btn-action {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .update-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .btn-update-status {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .investor-meta-box {
+        margin: -6px -6px 0 -6px;
+    }
+    
+    .meta-row {
+        padding: 15px;
+    }
+    
+    .stat-number {
+        font-size: 20px;
+    }
+    
+    .stat-label {
+        font-size: 12px;
+    }
+}
+
+/* Loading States */
+.btn-update-status.loading {
+    position: relative;
+    color: transparent;
+}
+
+.btn-update-status.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 16px;
+    height: 16px;
+    border: 2px solid transparent;
+    border-top: 2px solid #ffffff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translate(-50%, -50%) rotate(0deg); }
+    100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Custom Scrollbar */
+.message-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.message-content::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 3px;
+}
+
+.message-content::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+.message-content::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Enhanced Focus States */
+.status-select:focus,
+.admin-notes:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Tooltips */
+.tooltip {
+    position: relative;
+    cursor: help;
+}
+
+.tooltip::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1f2937;
+    color: #ffffff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    z-index: 1000;
+}
+
+.tooltip::after {
+    content: '';
+    position: absolute;
+    bottom: 115%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid transparent;
+    border-top-color: #1f2937;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+}
+
+.tooltip:hover::before,
+.tooltip:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Print Styles */
+@media print {
+    .dashboard-stats,
+    .dashboard-actions,
+    .quick-actions,
+    .update-actions {
+        display: none;
+    }
+    
+    .investor-meta-box {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    
+    .meta-row {
+        border-bottom: 1px solid #ccc;
+        page-break-inside: avoid;
+    }
+    
+    .meta-value {
+        background: transparent;
+        border: none;
+        padding: 5px 0;
+    }
+    
+    .subject-badge {
+        background: transparent;
+        color: #000;
+        border: 1px solid #000;
+    }
+}

@@ -1,0 +1,222 @@
+/* Admin Quote Meta Box Styles */
+.quote-meta-box {
+    background: #fff;
+}
+
+.quote-meta-box .form-table {
+    margin: 0;
+}
+
+.quote-meta-box .form-table th {
+    background: #f9f9f9;
+    font-weight: 600;
+    color: #333;
+    padding: 15px;
+    vertical-align: top;
+    width: 200px;
+    border-right: 1px solid #eee;
+}
+
+.quote-meta-box .form-table td {
+    padding: 15px;
+    vertical-align: top;
+}
+
+.quote-meta-box input[type="text"],
+.quote-meta-box input[type="email"],
+.quote-meta-box textarea,
+.quote-meta-box select {
+    width: 100%;
+    max-width: 500px;
+}
+
+.quote-meta-box input[readonly],
+.quote-meta-box textarea[readonly] {
+    background: #f9f9f9;
+    color: #666;
+}
+
+.quote-meta-box select {
+    height: auto;
+    padding: 8px;
+}
+
+/* Quote Products Display */
+.quote-products {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    max-width: 600px;
+}
+
+.quote-product-item {
+    border-bottom: 1px solid #eee;
+    padding: 15px;
+    background: #fff;
+}
+
+.quote-product-item:last-child {
+    border-bottom: none;
+}
+
+.quote-product-item:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.product-info strong {
+    display: block;
+    color: #333;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.product-url {
+    margin: 0;
+}
+
+.product-url a {
+    color: #0073aa;
+    text-decoration: none;
+    font-size: 12px;
+    word-break: break-all;
+}
+
+.product-url a:hover {
+    text-decoration: underline;
+}
+
+/* Quote Status Column Styles */
+.quote-status-pending {
+    background: #fff3cd;
+    color: #856404;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.quote-status-processing {
+    background: #cce5ff;
+    color: #004085;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.quote-status-completed {
+    background: #d4edda;
+    color: #155724;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.quote-status-cancelled {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Quote List Table Improvements */
+.wp-list-table .column-customer {
+    width: 200px;
+}
+
+.wp-list-table .column-status {
+    width: 120px;
+}
+
+.wp-list-table .column-products {
+    width: 100px;
+}
+
+.wp-list-table .column-customer small {
+    color: #666;
+    font-style: italic;
+}
+
+/* Meta Box Header */
+.quote-meta-box h3 {
+    background: #f1f1f1;
+    margin: -12px -12px 20px -12px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Responsive Admin Styles */
+@media screen and (max-width: 782px) {
+    .quote-meta-box .form-table th,
+    .quote-meta-box .form-table td {
+        display: block;
+        width: 100%;
+        padding: 10px 0;
+    }
+    
+    .quote-meta-box .form-table th {
+        background: none;
+        border-right: none;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 5px;
+    }
+    
+    .quote-products {
+        max-width: 100%;
+    }
+    
+    .quote-product-item {
+        padding: 10px;
+    }
+}
+
+/* Custom Post Type Icon */
+.wp-menu-image.dashicons-format-quote:before {
+    content: "\f122";
+}
+
+/* Enhanced Form Styling */
+.quote-meta-box .form-table tr:hover th,
+.quote-meta-box .form-table tr:hover td {
+    background: #f8f9fa;
+}
+
+.quote-meta-box .form-table tr {
+    transition: background 0.2s ease;
+}
+
+/* Status Select Styling */
+.quote-meta-box select#quote_status {
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.quote-meta-box select#quote_status:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0, 115, 170, 0.1);
+}
+
+/* Empty State Styling */
+.quote-products p {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 30px;
+    margin: 0;
+}
+
+/* Product Count Badge */
+.wp-list-table .column-products {
+    font-weight: 600;
+    color: #0073aa;
+}
